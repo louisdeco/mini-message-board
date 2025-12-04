@@ -1,0 +1,32 @@
+body {
+    padding: 10% 35%;
+    background-color: #262624;
+}
+
+p {
+    margin: 0
+}
+
+.messageBoard {
+    background-color: #2b2b29;
+    border-radius: 1rem;
+    min-height: 60vh;
+    padding: 1rem;
+    border: 1px #353532 solid;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.message {
+    color: white;
+    margin: 0;
+}
+
+.messageContent {
+    display: flex;
+}
+
+.info {
+    font-size: 0.6rem;
+}
