@@ -19,4 +19,4 @@ indexRouter.get('/', (req, res) => {
     res.render('index', { messages: messages });
 });
 
-export default indexRouter;
+export {messages, indexRouter};
